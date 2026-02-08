@@ -2,5 +2,8 @@
 body {
   font-family: 'Outfit Variable', sans-serif;
 }
-
-
+#models{
+  display: flex ;
+  flex-direction: column;
+  width: 60%;
+}
