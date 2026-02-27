@@ -1,10 +1,19 @@
 import '@fontsource-variable/outfit';
-import { Button } from '@mui/material';
+import { Button, CssBaseline, TextField } from '@mui/material';
+import { useState } from 'react';
 function App() {
-
+  const [value,setValue]=useState("")
+  const [isLoading]=useState(true)
   return (
     <>
-   <Button variant='contained'>Click Me</Button>
+    <CssBaseline/>
+    <Button variant='contained'>Click Me</Button>
+    <TextField
+      value={value}
+      onChange={(e)=>setValue(e.target.value)}
+      error={!value}
+      disabled={!isLoading}
+    />
     </>
   )
 }
